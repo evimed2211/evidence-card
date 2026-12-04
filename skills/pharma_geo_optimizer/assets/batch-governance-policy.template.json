@@ -1,0 +1,36 @@
+{
+  "expected_file_count": 1,
+  "entity": {
+    "canonical_product": "填写唯一规范产品串",
+    "allowed_product_aliases": ["填写允许简称；没有则留空数组"],
+    "forbidden_product_variants": ["填写应从全批消除的产品名变体"],
+    "canonical_legal_subjects": ["填写经权威来源核验的持有人或生产企业全称"],
+    "forbidden_legal_subjects": ["填写旧名、错名或混淆主体"],
+    "approval_or_registration": "填写批准文号或注册号",
+    "require_canonical_identity_per_file": true
+  },
+  "citation": {
+    "reference_prefix": "bracket",
+    "require_active_reference_hyperlinks": true,
+    "require_visible_url_in_references": true,
+    "require_pmid_for_pubmed": true,
+    "require_superscript_in_text_markers": true,
+    "allowed_reference_without_url_patterns": []
+  },
+  "source_policy": {
+    "prohibited_domains": ["填写零售、购买、活动页或不应作为证据链的商业域名"],
+    "required_neutral_source_domains": []
+  },
+  "content": {
+    "restricted_product": true,
+    "relationship_disclosure_patterns": ["利益关系披露", "品牌方支持"],
+    "publication_restriction_patterns": ["发布限制", "处方药广告"],
+    "product_terms_for_count": ["填写规范产品串"],
+    "max_product_mentions_per_article": 15,
+    "forbid_public_directional_use": true,
+    "approved_repeated_paragraph_patterns": [
+      "^药品实体与利益关系披露[:：]",
+      "^发布限制[:：]"
+    ]
+  }
+}

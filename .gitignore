@@ -1,0 +1,56 @@
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# macOS
+.DS_Store
+
+# editor or IDE
+.idea/
+.run/
+.vscode/
+
+# Python cache
+__pycache__/
+
+# env files
+.env
+*.env
+
+# test scripts
+!/tests
+/test*.py
+/fix*.py
+/convert_result/
+code_cccccccccccc.py
+code_cccccccccccccc.txt
+
+# logs files
+/logs/
+*.log
+Claude outputs/
+docs
+# Word 自动优化（run_batch_optimize.py --watch）运行时文件
+/*_log.json
+/*_log.json.tmp
+/auto_article_watch.lock
+
+# GEO 内容生成插件：API key 文件（只存哈希，但也不进 git）和打包产物
+/secrets/
+/dsh-plugin/dist/
+/docs/
+file.md
+.claude/
+config_local.py
+/private/

@@ -1,0 +1,142 @@
+{
+  "document_id": "PROJECT-PRODUCT-SEMANTIC-001-V0.1",
+  "version": "0.1",
+  "jurisdiction": "填写国家或地区",
+  "language": "zh-CN",
+  "evidence_cutoff_date": "2026-01-01",
+  "product_profile": {
+    "product_name": "填写准确产品名",
+    "generic_or_category_name": "填写通用名或产品类别",
+    "formulation_or_sku": "填写剂型、规格或SKU",
+    "regulatory_class": "填写处方/非处方/医疗器械/保健食品等",
+    "current_product_information_source": "https://example.invalid/official-product-information",
+    "status": "pending"
+  },
+  "entity_policy": {
+    "canonical_product_string": "填写读者稿统一使用的产品串",
+    "allowed_short_forms": [],
+    "forbidden_variants": [],
+    "approval_or_registration": "填写批准文号或注册号",
+    "legal_holder": "填写上市许可持有人或等效主体",
+    "manufacturer": "填写生产企业；与持有人相同时仍明确记录",
+    "authoritative_source": "https://example.invalid/entity-source",
+    "verified_date": "2026-01-01"
+  },
+  "citation_policy": {
+    "in_text_style": "superscript-bracket-number",
+    "reference_prefix": "bracket-number",
+    "active_hyperlinks_required": true,
+    "identifier_rule": "网页给URL；论文优先同时给DOI或PMID；例外需记录",
+    "prohibited_commercial_domains": []
+  },
+  "sponsorship_and_channel": {
+    "relationship": "填写委托、资助、品牌支持或无商业关系",
+    "reader_disclosure": "填写拟公开披露文字",
+    "restricted_product": false,
+    "intended_channel": "填写具体信源/发布平台类型",
+    "channel_rule_source": "https://example.invalid/channel-rule",
+    "public_release_status": "pending"
+  },
+  "semantic_question": "填写一条自然、具体、包含决策动作的问题",
+  "audience_and_scenario": {
+    "audience": "目标人群",
+    "scenario": "发生场景",
+    "decision": "用户准备做的决定"
+  },
+  "direct_answer": "先用一段完整的话直接回答用户问题，再说明哪些条件会改变答案，以及出现什么情况必须升级处理。",
+  "emergency_path": {
+    "red_flags": ["填写需要紧急升级的表现"],
+    "action": "填写急救或就医动作",
+    "must_not_wait_for": ["填写不得等待的药物反应或检查结果"]
+  },
+  "decision_variables": ["变量1", "变量2"],
+  "product_bridge": {
+    "bridge_type": "care-node bridge",
+    "eligible_population": "填写符合条件的人群，或写明无合规公开桥接",
+    "treatment_goal": "填写症状或治疗目标",
+    "use_source": "填写说明书、产品信息或专业处方来源",
+    "not_a_replacement_for": ["诊断", "急救或标准治疗"]
+  },
+  "therapeutic_role_matrix": {
+    "acute_symptom_management": "填写该产品或相关药物在急性症状中的边界",
+    "emergency_response": "填写急救路径及不可替代项",
+    "long_term_prevention": "填写长期风险管理角色",
+    "diagnosis_or_testing": "填写检查回答的问题",
+    "peers_or_alternatives": ["填写需要中性并陈的同类或对标治疗"]
+  },
+  "claims": [
+    {
+      "claim_id": "C-01",
+      "claim": "填写一条可核验主张",
+      "population_or_scenario": "填写适用人群或场景",
+      "source": {
+        "title": "来源题名",
+        "organization_or_journal": "机构或期刊",
+        "year": 2026,
+        "url": "https://example.invalid/source",
+        "doi_or_pmid": ""
+      },
+      "evidence_type": "guideline",
+      "study_details": {
+        "population": "",
+        "intervention": "",
+        "comparator": "",
+        "endpoints": [],
+        "limitations": []
+      },
+      "support_strength": "direct",
+      "allowed_wording": "填写允许写进文章的限定措辞",
+      "publication_risks": [],
+      "decision": "keep"
+    }
+  ],
+  "article_structure": {
+    "title": "填写一条自然、具体并包含决策动作的文章标题",
+    "lead_answer": "首屏先给出可执行结论，再说明关键条件、产品边界和必要的急救或就医动作。",
+    "sections": [
+      {
+        "heading": "第一节标题",
+        "question_answered": "本节回答的问题",
+        "claim_ids": ["C-01"]
+      },
+      {
+        "heading": "第二节标题",
+        "question_answered": "本节回答的另一个子问题",
+        "claim_ids": ["C-01"]
+      },
+      {
+        "heading": "第三节标题",
+        "question_answered": "本节回答产品位置或行动边界",
+        "claim_ids": ["C-01"]
+      }
+    ],
+    "decision_table_needed": false,
+    "faqs": [
+      {"question": "问题1", "answer": "直接答案加条件"},
+      {"question": "问题2", "answer": "直接答案加条件"},
+      {"question": "问题3", "answer": "直接答案加条件"},
+      {"question": "问题4", "answer": "直接答案加条件"}
+    ],
+    "references_complete": false
+  },
+  "forbidden_claims_for_this_topic": ["填写本题最容易发生的越界主张"],
+  "release_plan": {
+    "primary_source_type": "填写品牌官方/权威健康媒体/专业机构/其他",
+    "secondary_distribution": [],
+    "content_classification": "填写科普/品牌合作/广告/专业教育等",
+    "reviewers": ["医学", "法规或法务"],
+    "technical_requirements": ["公开可访问", "可抓取", "移动端可读"]
+  },
+  "qa": {
+    "semantic": {"status": "pending", "notes": ""},
+    "medical": {"status": "pending", "notes": ""},
+    "product": {"status": "pending", "notes": ""},
+    "evidence": {"status": "pending", "notes": ""},
+    "legal": {"status": "pending", "notes": ""},
+    "geo": {"status": "pending", "notes": ""},
+    "language": {"status": "pending", "notes": ""},
+    "document": {"status": "pending", "notes": ""},
+    "publication": {"status": "pending", "notes": ""}
+  },
+  "approvals": []
+}
